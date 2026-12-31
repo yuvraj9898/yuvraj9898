@@ -2,7 +2,7 @@
 
 **Full-stack software engineer · Udaipur, India**
 
-I build SaaS platforms and automate business workflows. Over the past 6+ years, I’ve worked on everything from the storefront shoppers see to the systems that handle transactions, loyalty rewards, and inventory reordering.
+I build SaaS platforms and automate business workflows. In more than six years of development, I’ve worked on everything from the storefront shoppers see to the systems that handle transactions, loyalty rewards, and inventory reordering.
 
 ## Selected work
 
